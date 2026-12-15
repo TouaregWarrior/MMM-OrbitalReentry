@@ -1,0 +1,28 @@
+{
+  "name": "mmm-orbitalreentry",
+  "version": "1.0.0",
+  "author": "TouaregWarrior",
+  "description": "Upcoming atmospheric re-entry forecasts and uncertainty windows for MagicMirror².",
+  "keywords": [
+    "magicmirror",
+    "satellite",
+    "reentry",
+    "space",
+    "orbit"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/TouaregWarrior/MMM-OrbitalReentry",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-OrbitalReentry.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TouaregWarrior/MMM-OrbitalReentry/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --check MMM-OrbitalReentry.js && node --check node_helper.js && node test.js"
+  }
+}
