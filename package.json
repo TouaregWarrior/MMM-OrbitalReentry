@@ -1,8 +1,8 @@
 {
   "name": "mmm-orbitalreentry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "TouaregWarrior",
-  "description": "Upcoming atmospheric re-entry forecasts and uncertainty windows for MagicMirror².",
+  "description": "Upcoming atmospheric re-entry forecasts and uncertainty windows for MagicMirror\u00b2.",
   "keywords": [
     "satellite",
     "reentry",
@@ -23,5 +23,6 @@
   },
   "scripts": {
     "test": "node --check MMM-OrbitalReentry.js && node --check node_helper.js && node test.js"
-  }
+  },
+  "type": "commonjs"
 }

@@ -88,6 +88,8 @@ pm2 restart MagicMirror
 
 ## Configuration Options
 
+The included `config.schema.json` describes the options inside `config` for validation and compatible editor support.
+
 Set `position` and `header` alongside `module`. Put the remaining options inside `config`.
 
 | Option | Default | Description |

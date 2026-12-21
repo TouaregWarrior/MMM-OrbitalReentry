@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-OrbitalReentry configuration",
+  "type": "object",
+  "properties": {
+    "width": {
+      "type": "string",
+      "default": "450px",
+      "description": "CSS display width.",
+      "minLength": 1
+    },
+    "maxEntries": {
+      "type": "integer",
+      "default": 5,
+      "description": "Maximum number of displayed forecasts.",
+      "minimum": 1
+    },
+    "updateInterval": {
+      "type": "integer",
+      "default": 3600000,
+      "description": "Feed polling interval in milliseconds.",
+      "minimum": 900000
+    },
+    "amberHours": {
+      "type": "number",
+      "default": 24,
+      "description": "Amber countdown threshold in hours.",
+      "minimum": 0
+    },
+    "redHours": {
+      "type": "number",
+      "default": 6,
+      "description": "Red countdown threshold in hours.",
+      "minimum": 0
+    },
+    "showFlags": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show country flags."
+    },
+    "showType": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show object type icons."
+    },
+    "useColour": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enable countdown colours."
+    },
+    "useUTC": {
+      "type": "boolean",
+      "default": false,
+      "description": "Display times in UTC."
+    },
+    "hideStarlink": {
+      "type": "boolean",
+      "default": false,
+      "description": "Exclude Starlink objects."
+    }
+  },
+  "additionalProperties": false
+}
